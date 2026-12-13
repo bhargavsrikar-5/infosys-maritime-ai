@@ -1,0 +1,32 @@
+# Git metadata and local configuration
+.git
+.gitignore
+.env
+.env.*
+!.env.example
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Local runtime state, databases and logs
+runtime_data/
+data/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Notebook checkpoints
+.ipynb_checkpoints/
