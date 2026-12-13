@@ -1,0 +1,33 @@
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Runtime data, databases and logs
+runtime_data/
+data/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Model/cache downloads (keep large generated files out of Git)
+.cache/
+huggingface_cache/
+models/cache/
+
+# Notebook / editor / OS artifacts
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
